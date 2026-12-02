@@ -25,7 +25,7 @@ Copy-Item .env.example .env
 
 A API inicia em `http://localhost:4000`. Frontend Next.js normalmente roda em `http://localhost:3000`.
 
-Antes de iniciar, configure `MONGODB_URI` no `.env` para apontar para uma instância MongoDB acessível. Para usar a análise de IA, informe sua chave em `GEMINI_API_KEY`. Gere um valor secreto próprio para `JWT_SECRET`; não reutilize o valor de exemplo em produção.
+Antes de iniciar, configure `MONGODB_URI` no `.env` para apontar para uma instância MongoDB acessível. Gere um segredo para `JWT_SECRET` (por exemplo, com `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"`) e adicione-o ao `.env`. Para usar a análise de IA, informe sua chave em `GEMINI_API_KEY`. Não use valores de exemplo em produção.
 
 ## Variáveis de ambiente
 
